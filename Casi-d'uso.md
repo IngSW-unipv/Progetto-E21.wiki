@@ -1,5 +1,3 @@
-# Caso d’uso 0: Registrazione
-
 L'utente si registra tramite email, password e dati anagrafici.
 Per poter creare e partecipare alle aste è necessaria un’ulteriore verifica dell’identità.
 Prerequisito per caso d'uso 1 e 2.
@@ -10,15 +8,21 @@ Prerequisito per caso d'uso 1 e 2.
 
 **Portata:** Casa d’aste
 
-**Livello:** obiettivo utente
+**Livello:** Obiettivo utente
 
 **Attore primario:** Venditore
 
 **Parti interessate e interessi:**
 
-* venditore: vuole creare un annuncio per mettere in asta uno o più lotti. Vuole essere tutelato durante la durata dell’asta e conservare lo storico di tutte le vendite.
- 
+* Venditore: vuole creare un annuncio per mettere in asta uno o più lotti. Vuole essere tutelato durante la durata dell’asta e conservare lo storico di tutte le vendite.
+
+**Precondizioni:** L'utente si deve essere registrato tramite email, password e dati anagrafici.
+Per poter creare le aste è necessaria un’ulteriore verifica dell’identità.
+
+
+
 **Scenario principale di successo:**
+
 1. Il venditore si interfaccia al sistema 
 2. Il venditore crea un’asta definendo data e ora inizio/fine, prezzo base, prezzo di riserva e descrizione lotto
 3. L’annuncio viene approvato dai moderatori e pubblicato
@@ -42,13 +46,16 @@ Gli utenti possono segnalare un compratore ai moderatori
 
 **Portata:** Casa d’aste
 
-**Livello:** obiettivo utente
+**Livello:** Obiettivo utente
 
 **Attore primario:** Compratore
 
 **Parti interessate e interessi:**
 
-* compratore: vuole acquistare uno o più lotti. Vuole un rendiconto dei sugli acquisti. Vuole una visualizzazione degli articoli acquistabili e dei loro prezzi e del tempo mancante per la fine dell’asta.
+* Compratore: vuole acquistare uno o più lotti. Vuole un rendiconto dei sugli acquisti. Vuole una visualizzazione degli articoli acquistabili e dei loro prezzi e del tempo mancante per la fine dell’asta.
+
+**Precondizioni:** L'utente si deve essere registrato tramite email, password e dati anagrafici.
+Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’identità.
 
 **Scenario principale di successo:**
 
