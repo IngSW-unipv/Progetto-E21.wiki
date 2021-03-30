@@ -1,7 +1,8 @@
 # Caso d’uso 0: Registrazione
 
-Registrazione tramite email e password.
-Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’identità.
+L'utente si registra tramite email, password e dati anagrafici.
+Per poter creare e partecipare alle aste è necessaria un’ulteriore verifica dell’identità.
+Prerequisito per caso d'uso 1 e 2.
 
 
 
@@ -37,23 +38,30 @@ Gli utenti possono segnalare un compratore ai moderatori
  
  
  
-Caso d'uso 2: Compratore
-Portata: Casa d’aste
-Livello: obiettivo utente
-Attore primario: Compratore
-Parti interessate e interessi:
-compratore: vuole acquistare uno o più lotti. Vuole un rendiconto dei sugli acquisti. Vuole una visualizzazione degli articoli acquistabili e dei loro prezzi e del tempo mancante per la fine dell’asta.
-Scenario principale di successo:
-Il compratore si interfaccia al sistema
-Il compratore sceglie un’asta a cui partecipare e fa un’offerta con deposito
-Il compratore si aggiudica il lotto
-Il compratore procede al pagamento a seconda del metodo di pagamento accettato dal venditore.
-Il compratore conferma la ricezione del lotto
-Il compratore valuta il venditore(opzionale)
+# Caso d'uso 2: Compratore
+
+**Portata:** Casa d’aste
+
+**Livello:** obiettivo utente
+
+**Attore primario:** Compratore
+
+**Parti interessate e interessi:**
+
+* compratore: vuole acquistare uno o più lotti. Vuole un rendiconto dei sugli acquisti. Vuole una visualizzazione degli articoli acquistabili e dei loro prezzi e del tempo mancante per la fine dell’asta.
+
+**Scenario principale di successo:**
+
+1. Il compratore si interfaccia al sistema
+2. Il compratore sceglie un’asta a cui partecipare e fa un’offerta con deposito
+3. Il compratore si aggiudica il lotto
+4. Il compratore procede al pagamento a seconda del metodo di pagamento accettato dal venditore.
+5. Il compratore conferma la ricezione del lotto
+6. Il compratore valuta il venditore(opzionale)
  
-Estensioni:
-Gli utenti possono segnalare un venditore ai moderatori
-Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
+**Estensioni:**
+* Gli utenti possono segnalare un venditore ai moderatori
+* Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
 Possibilità di pagare con criptovalute collegando il proprio wallet ( blockchain , metamask ..) 
 
 
