@@ -5,14 +5,14 @@ Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’ide
 
 
 
-# Caso d'uso 1: Compratore
-Portata: Casa d’aste
-Livello: obiettivo utente
-Attore primario: Venditore
-Parti interessate e interessi:
+# **Caso d'uso 1: Compratore**
+**Portata:** Casa d’aste
+**Livello:** obiettivo utente
+**Attore primario:** Venditore
+**Parti interessate e interessi:**
 venditore: vuole creare un annuncio per mettere in asta uno o più lotti. Vuole essere tutelato durante la durata dell’asta e conservare lo storico di tutte le vendite.
  
-Scenario principale di successo:
+**Scenario principale di successo:**
 Il venditore si interfaccia al sistema
 Il venditore crea un’asta definendo data e ora inizio/fine, prezzo base, prezzo di riserva e descrizione lotto
 L’annuncio viene approvato dai moderatori e pubblicato
