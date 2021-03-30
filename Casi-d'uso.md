@@ -20,7 +20,7 @@ Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’ide
 ### Scenario principale di successo:
 **1.** Il venditore si interfaccia al sistema
 
-**2.** Il venditore crea un’asta definendo data e ora inizio, prezzo base e descrizione lotto
+**2.** Il venditore crea un’asta definendo data e ora inizio/fine, prezzo base e descrizione lotto
 
 **3.** L’annuncio viene approvato dai moderatori e pubblicato
 
