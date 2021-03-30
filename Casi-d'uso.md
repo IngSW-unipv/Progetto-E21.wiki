@@ -34,5 +34,7 @@
 
 **11.** Il compratore valuta il venditore(opzionale)
 
+### Estensioni:
+* Gli utenti possono segnalare un venditore ai moderatori
 
-
+* Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
