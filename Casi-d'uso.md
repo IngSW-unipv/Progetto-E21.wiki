@@ -1,3 +1,9 @@
+# Caso d’uso 0: Registrazione
+
+Registrazione tramite email, password e metodo di pagamento.
+Per poter creare aste è necessaria un’ulteriore verifica dell’identità.
+
+
 # Caso d'uso 1: Elabora acquisto
 ###  Portata: Casa d’aste
 
