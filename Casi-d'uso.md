@@ -4,52 +4,55 @@ Registrazione tramite email e password.
 Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’identità.
 
 
-# Caso d'uso 1: Elabora acquisto
-###  Portata: Casa d’aste
 
-###  Livello: Obiettivo utente
+# Caso d'uso 1: Compratore
+Portata: Casa d’aste
+Livello: obiettivo utente
+Attore primario: Venditore
+Parti interessate e interessi:
+venditore: vuole creare un annuncio per mettere in asta uno o più lotti. Vuole essere tutelato durante la durata dell’asta e conservare lo storico di tutte le vendite.
+ 
+Scenario principale di successo:
+Il venditore si interfaccia al sistema
+Il venditore crea un’asta definendo data e ora inizio/fine, prezzo base, prezzo di riserva e descrizione lotto
+L’annuncio viene approvato dai moderatori e pubblicato
+Il venditore attende la fine dell’asta
+Il pagamento viene verificato dal venditore
+Il venditore attende la conferma di ricezione del lotto
+Il venditore valuta il compratore (opzionale) 
+ 
+Estensioni:
+Gli utenti possono segnalare un compratore ai moderatori
+ 
+Requisiti speciali:
+*possibilità di visualizzare il testo in 2 lingue
+*vendita immobili
+ 
+ 
+ 
+Caso d'uso 2: Compratore
+Portata: Casa d’aste
+Livello: obiettivo utente
+Attore primario: Compratore
+Parti interessate e interessi:
+compratore: vuole acquistare uno o più lotti. Vuole un rendiconto dei sugli acquisti. Vuole una visualizzazione degli articoli acquistabili e dei loro prezzi e del tempo mancante per la fine dell’asta.
+Scenario principale di successo:
+Il compratore si interfaccia al sistema
+Il compratore sceglie un’asta a cui partecipare e fa un’offerta con deposito
+Il compratore si aggiudica il lotto
+Il compratore procede al pagamento a seconda del metodo di pagamento accettato dal venditore.
+Il compratore conferma la ricezione del lotto
+Il compratore valuta il venditore(opzionale)
+ 
+Estensioni:
+Gli utenti possono segnalare un venditore ai moderatori
+Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
+Possibilità di pagare con criptovalute collegando il proprio wallet ( blockchain , metamask ..) 
 
-### Attore primario: Compratore, Venditore
-
-### Parti interessate e interessi:
-
-* **Compratore:** vuole acquistare uno o più lotti. Vuole un rendiconto degli acquisti. Vuole una visualizzazione degli articoli acquistabili e dei loro prezzi e del tempo mancante per la fine dell’asta.
-
-* **Venditore:** vuole creare un annuncio per mettere in asta uno o più lotti mobili o immobili. Vuole essere tutelato durante la durata dell’asta e conservare lo storico di tutte le vendite.
-
-### Scenario principale di successo:
-**1.** Il venditore si interfaccia al sistema
-
-**2.** Il venditore crea un’asta definendo data e ora inizio/fine, prezzo base e descrizione lotto
-
-**3.** L’annuncio viene approvato dai moderatori e pubblicato
-
-**4.** Il compratore si interfaccia al sistema
-
-**5.** Il compratore sceglie un’asta a cui partecipare e fa un’offerta
-
-**6.** Il compratore si aggiudica il lotto
-
-**7.** Il compratore procede al pagamento a secondo del metodo di pagamento accettato dal venditore
-
-**8.** Il pagamento viene verificato dai moderatori
-
-**9.** Il venditore spedisce il lotto
-
-**10.** Il compratore conferma la ricezione del lotto
-
-**11.** Il compratore valuta il venditore(opzionale)
-
-### Estensioni:
-* Gli utenti possono segnalare un venditore ai moderatori
-
-* Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
-
-* Possibilità di pagare con criptovalute collegando il proprio wallet ( blockchain , metamask .. ) 
 
 
 
-
+Eccezioni 
 # Caso d’uso 2: Pagamento non effettuato
 
 Un utente accede all’applicazione e cerca una determinata asta a cui partecipare. Una volta scelto un lotto, se l’asta è già aperta può fare un’offerta.
