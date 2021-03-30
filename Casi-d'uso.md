@@ -6,6 +6,7 @@ Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’ide
 
 
 # **Caso d'uso 1: Compratore**
+
 **Portata:** Casa d’aste
 **Livello:** obiettivo utente
 **Attore primario:** Venditore
