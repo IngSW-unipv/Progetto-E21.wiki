@@ -30,5 +30,9 @@
 
 **9.** Il venditore spedisce il lotto
 
+**10.** Il compratore conferma la ricezione del lotto
+
+**11.** Il compratore valuta il venditore(opzionale)
+
 
 
