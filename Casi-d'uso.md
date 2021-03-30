@@ -1,9 +1,3 @@
-L'utente si registra tramite email, password e dati anagrafici.
-Per poter creare e partecipare alle aste è necessaria un’ulteriore verifica dell’identità.
-Prerequisito per caso d'uso 1 e 2.
-
-
-
 # **Caso d'uso 1: Venditore**
 
 **Portata:** Casa d’aste
