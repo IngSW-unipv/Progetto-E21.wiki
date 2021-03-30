@@ -52,7 +52,7 @@ Possibilità di pagare con criptovalute collegando il proprio wallet ( blockchai
 
 
 
-Eccezioni 
+**Eccezioni** 
 # Caso d’uso 2: Pagamento non effettuato
 
 Un utente accede all’applicazione e cerca una determinata asta a cui partecipare. Una volta scelto un lotto, se l’asta è già aperta può fare un’offerta.
