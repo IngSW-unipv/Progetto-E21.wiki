@@ -14,7 +14,8 @@ Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’ide
 **Attore primario:** Venditore
 
 **Parti interessate e interessi:**
-venditore: vuole creare un annuncio per mettere in asta uno o più lotti. Vuole essere tutelato durante la durata dell’asta e conservare lo storico di tutte le vendite.
+
+* venditore: vuole creare un annuncio per mettere in asta uno o più lotti. Vuole essere tutelato durante la durata dell’asta e conservare lo storico di tutte le vendite.
  
 **Scenario principale di successo:**
 Il venditore si interfaccia al sistema
