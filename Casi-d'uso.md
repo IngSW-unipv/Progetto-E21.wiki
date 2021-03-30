@@ -5,7 +5,7 @@ Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’ide
 
 
 
-# **Caso d'uso 1: Compratore**
+# **Caso d'uso 1: Venditore**
 
 **Portata:** Casa d’aste
 
@@ -26,12 +26,14 @@ Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’ide
 6. Il venditore attende la conferma di ricezione del lotto
 7. Il venditore valuta il compratore (opzionale) 
  
-Estensioni:
+**Estensioni:**
+
 Gli utenti possono segnalare un compratore ai moderatori
  
-Requisiti speciali:
-*possibilità di visualizzare il testo in 2 lingue
-*vendita immobili
+**Requisiti speciali:**
+
+* possibilità di visualizzare il testo in 2 lingue
+* vendita immobili
  
  
  
