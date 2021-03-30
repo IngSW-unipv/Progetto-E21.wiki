@@ -18,13 +18,13 @@ Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’ide
 * venditore: vuole creare un annuncio per mettere in asta uno o più lotti. Vuole essere tutelato durante la durata dell’asta e conservare lo storico di tutte le vendite.
  
 **Scenario principale di successo:**
-Il venditore si interfaccia al sistema
-Il venditore crea un’asta definendo data e ora inizio/fine, prezzo base, prezzo di riserva e descrizione lotto
-L’annuncio viene approvato dai moderatori e pubblicato
-Il venditore attende la fine dell’asta
-Il pagamento viene verificato dal venditore
-Il venditore attende la conferma di ricezione del lotto
-Il venditore valuta il compratore (opzionale) 
+1. Il venditore si interfaccia al sistema 
+2. Il venditore crea un’asta definendo data e ora inizio/fine, prezzo base, prezzo di riserva e descrizione lotto
+3. L’annuncio viene approvato dai moderatori e pubblicato
+4. Il venditore attende la fine dell’asta
+5. Il pagamento viene verificato dal venditore
+6. Il venditore attende la conferma di ricezione del lotto
+7. Il venditore valuta il compratore (opzionale) 
  
 Estensioni:
 Gli utenti possono segnalare un compratore ai moderatori
