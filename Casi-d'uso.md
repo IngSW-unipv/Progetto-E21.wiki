@@ -1,7 +1,7 @@
 # Caso d'uso 1: Elabora acquisto
   **Portata:** Casa d’aste
 
-  **Livello**: obiettivo utente
+  **Livello**: Obiettivo utente
 
   **Attore primario:** Compratore, Venditore
 
