@@ -1,0 +1,1 @@
+Il progetto consiste nella realizzazione di un applicativo per la gestione di aste online. L'applicazione permetterà agli utenti sia di mettere all’asta dei propri beni che partecipare alle aste di altri utenti.
