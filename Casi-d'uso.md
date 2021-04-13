@@ -63,7 +63,7 @@ Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’ide
 **Estensioni:**
 * Gli utenti possono segnalare un venditore ai moderatori
 * Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
-Possibilità di pagare con criptovalute collegando il proprio wallet ( blockchain , metamask ..) 
+Possibilità di pagare con criptovalute collegando il proprio wallet ( metamask ..) 
 
 **Eccezioni:** 
 * Se l'annuncio contiene testi o immagini non consentite può essere scartato in fase di revisione, il venditore verrà notificato e dovrà crearne uno nuovo.
