@@ -1,1 +1,1 @@
-![](https://lucid.app/publicSegments/view/f1527153-48d2-47b2-bd79-e94fde5d17cf/image.jpeg)
+![](https://cdn.discordapp.com/attachments/826449853847699478/836236147696992277/CasaDAsta.png)
