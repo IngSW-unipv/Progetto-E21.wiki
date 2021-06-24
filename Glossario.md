@@ -22,6 +22,11 @@ Quantità minima di soldi necessari per poter effettuare una nuova offerta
 **Utente:**
 Utente in grado di creare o partecipare ad aste dopo aver verificato la propria identità
 
+
+
+
+
+
 **Aneddoto:**
 Presso gli antichi Romani una vendita pubblica era annunciata da un'hasta, simbolo di proprietà, che si piantava sul luogo del pubblico incanto e come segno della pubblica autorità. È proprio attraverso le aste che gli antichi romani ripartivano il tesoro conquistato in guerra. In latino esistevano le seguenti espressioni: sub hastā venděre o hastae subicěre (vendere all'incanto); hastam poněre ("piantare l'asta", cioè "annunciare una pubblica vendita") ; ab hastā (acquisto all'incanto); ius hastae (diritto di vendita all'incanto)
 
