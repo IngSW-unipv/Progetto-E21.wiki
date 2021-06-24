@@ -1,4 +1,4 @@
-## **Amministratore
+## **Amministratore**
 Proprietario dell'applicazione e in possesso di tutti i diritti su di essa, inoltre è l’unico in grado di creare dei profili da moderatore.
 ## **Asta**
 Annuncio con durata prefissata per la vendita di un lotto al maggior offerente
