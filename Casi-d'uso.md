@@ -11,28 +11,20 @@
 * Venditore: vuole creare un annuncio per mettere in asta uno o più lotti. Vuole essere tutelato durante la durata dell’asta e conservare lo storico di tutte le vendite.
 
 **Precondizioni:** L'utente si deve essere registrato tramite email, password e dati anagrafici.
-Per poter creare le aste è necessaria un’ulteriore verifica dell’identità.
 
 **Scenario principale di successo:**
 
 1. Il venditore si interfaccia al sistema 
-2. Il venditore crea un’asta definendo data e ora inizio/fine, prezzo base, prezzo di riserva e descrizione lotto
+2. Il venditore crea un’asta definendo data e ora inizio/fine, prezzo base, rialzo, descrizione lotto ed oggetti 
 3. L’annuncio viene approvato dai moderatori e pubblicato
 4. Il venditore attende la fine dell’asta
 5. Il pagamento viene verificato dal venditore
-6. Il venditore attende la conferma di ricezione del lotto
-7. Il venditore valuta il compratore (opzionale) 
+6. Il venditore attende la conferma di ricezione del lotto 
  
-**Estensioni:**
+** Possibili estensioni:**
 
+* Il venditore deve verificare la propria identità prima di pubblicare un annuncio
 * Gli utenti possono segnalare un compratore ai moderatori
-
-**Eccezioni:** Se un utente non procede al pagamento entro la finestra temporale concessa perderà la quota depositata come cauzione nel momento di partecipazione all'asta. 
- 
-**Requisiti speciali:**
-
-* possibilità di visualizzare il testo in 2 lingue
-* vendita immobili
  
  
  
@@ -49,7 +41,6 @@ Per poter creare le aste è necessaria un’ulteriore verifica dell’identità.
 * Compratore: vuole acquistare uno o più lotti. Vuole un rendiconto dei sugli acquisti. Vuole una visualizzazione degli articoli acquistabili e dei loro prezzi e del tempo mancante per la fine dell’asta.
 
 **Precondizioni:** L'utente si deve essere registrato tramite email, password e dati anagrafici.
-Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’identità.
 
 **Scenario principale di successo:**
 
@@ -60,10 +51,11 @@ Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’ide
 5. Il compratore conferma la ricezione del lotto
 6. Il compratore valuta il venditore(opzionale)
  
-**Estensioni:**
+**Possibili estensioni:**
 * Gli utenti possono segnalare un venditore ai moderatori
 * Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
-Possibilità di pagare con criptovalute collegando il proprio wallet ( metamask ..) 
+* Possibilità di pagare con criptovalute collegando il proprio wallet ( metamask ..) 
+* Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’identità.
 
 **Eccezioni:** 
 * Se l'annuncio contiene testi o immagini non consentite può essere scartato in fase di revisione, il venditore verrà notificato e dovrà crearne uno nuovo.
