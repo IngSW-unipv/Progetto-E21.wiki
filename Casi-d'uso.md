@@ -45,7 +45,7 @@
 **Scenario principale di successo:**
 
 1. Il compratore si interfaccia al sistema
-2. Il compratore sceglie un’asta a cui partecipare e fa un’offerta con deposito
+2. Il compratore sceglie un’asta a cui partecipare e fa un’offerta
 3. Il compratore si aggiudica il lotto
 4. Il compratore procede al pagamento a seconda del metodo di pagamento accettato dal venditore.
 5. Il compratore conferma la ricezione del lotto
@@ -55,7 +55,8 @@
 * Gli utenti possono segnalare un venditore ai moderatori
 * Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
 * Possibilità di pagare con criptovalute collegando il proprio wallet ( metamask ..) 
-* Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’identità.
+* Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’identità
+* Richiesta di un deposito al momento della prima puntata
 
 **Eccezioni:** 
 * Se l'annuncio contiene testi o immagini non consentite può essere scartato in fase di revisione, il venditore verrà notificato e dovrà crearne uno nuovo.
