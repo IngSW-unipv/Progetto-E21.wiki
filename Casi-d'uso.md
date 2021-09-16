@@ -21,7 +21,7 @@
 5. Il pagamento viene verificato dal venditore
 6. Il venditore attende la conferma di ricezione del lotto 
  
-** Possibili estensioni:**
+** Possibili estensioni: **
 
 * Il venditore deve verificare la propria identità prima di pubblicare un annuncio
 * Gli utenti possono segnalare un compratore ai moderatori
