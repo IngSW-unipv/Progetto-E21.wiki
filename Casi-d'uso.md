@@ -21,7 +21,7 @@
 5. Il pagamento viene verificato dal venditore
 6. Il venditore attende la conferma di ricezione del lotto 
  
-** Possibili estensioni: **
+**Possibili estensioni:**
 
 * Il venditore deve verificare la propria identità prima di pubblicare un annuncio
 * Gli utenti possono segnalare un compratore ai moderatori
@@ -51,7 +51,7 @@
 5. Il compratore conferma la ricezione del lotto
 6. Il compratore valuta il venditore(opzionale)
  
-** Possibili estensioni: **
+**Possibili estensioni:**
 * Gli utenti possono segnalare un venditore ai moderatori
 * Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
 * Possibilità di pagare con criptovalute collegando il proprio wallet ( metamask ..) 
