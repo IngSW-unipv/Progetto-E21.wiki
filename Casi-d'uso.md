@@ -51,7 +51,7 @@
 5. Il compratore conferma la ricezione del lotto
 6. Il compratore valuta il venditore(opzionale)
  
-**Possibili estensioni:**
+** Possibili estensioni: **
 * Gli utenti possono segnalare un venditore ai moderatori
 * Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
 * Possibilità di pagare con criptovalute collegando il proprio wallet ( metamask ..) 
