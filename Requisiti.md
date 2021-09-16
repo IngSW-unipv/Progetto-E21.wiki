@@ -12,7 +12,7 @@
 
 ## **Requisiti di sistema**
 * La registrazione dei nuovi utenti deve essere verificata tramite indirizzo email
-* La partecipazione alle aste è concessa a tutti gli utenti registrati con un metodo di pagamento valido
+* La partecipazione e creazione aste è concessa a tutti gli utenti registrati con un metodo di pagamento valido e dopo aver verificato la propria identità
 * Una volta creata un’asta non è possibile chiuderla prima del tempo previsto
 * Una volta fatta un’offerta non è possibile ritirarla
 * L’account moderatore può essere creato soltanto dall’admin del sistema
