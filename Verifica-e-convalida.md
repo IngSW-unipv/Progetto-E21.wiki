@@ -1,0 +1,1 @@
+Testate la creazione e rimozione di utenti e la gestione delle puntate tramite JUnit
