@@ -21,7 +21,7 @@
 5. Il pagamento viene verificato dal venditore
 6. Il venditore attende la conferma di ricezione del lotto 
  
-**Possibili estensioni:**
+**Estensioni:**
 
 * Se il compratore si rifiuta di pagare entro il tempo limite verrà accreditato il deposito cautelare al venditore mentre l'annuncio dovrà essere pubblicato di nuovo.
  
