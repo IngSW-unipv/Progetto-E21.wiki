@@ -16,4 +16,5 @@ Quantità di soldi da sommare al prezzo corrente per la puntata
 **Utente:**
 Utente in grado di creare o partecipare ad aste dopo essersi registrato alla piattaforma
 
-
+**Sniping di un Asta:**
+Attendere che l'asta si stia per concludere prima di effettuare una puntata in modo da assicurarsi la vincita
