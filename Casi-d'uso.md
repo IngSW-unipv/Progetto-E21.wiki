@@ -23,8 +23,7 @@
  
 **Possibili estensioni:**
 
-* Il venditore deve verificare la propria identità prima di pubblicare un annuncio
-* Gli utenti possono segnalare un compratore ai moderatori
+* Se il compratore si rifiuta di pagare entro il tempo limite verrà accreditato il deposito cautelare al venditore mentre l'annuncio dovrà essere pubblicato di nuovo.
  
  
  
@@ -51,13 +50,8 @@
 5. Il compratore conferma la ricezione del lotto
 6. Il compratore valuta il venditore(opzionale)
  
-**Possibili estensioni:**
-* Gli utenti possono segnalare un venditore ai moderatori
-* Gli utenti possono incorrere in sanzioni se si rifiutano di pagare ad asta vinta
-* Possibilità di pagare con criptovalute collegando il proprio wallet ( metamask ..) 
-* Per poter partecipare alle aste è necessaria un’ulteriore verifica dell’identità
-* Richiesta di un deposito al momento della prima puntata
+**Estensioni:** 
 
-**Eccezioni:** 
 * Se l'annuncio contiene testi o immagini non consentite può essere scartato in fase di revisione, il venditore verrà notificato e dovrà crearne uno nuovo.
+* Il compratore si rifiuta di pagare entro il tempo limite e incorre in una sanzione
 
