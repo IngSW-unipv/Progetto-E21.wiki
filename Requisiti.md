@@ -33,6 +33,7 @@
 * Le aste devono rispettare certi requisiti per poter essere pubblicate
 * Un utente non può fare due offerte consecutive per la stessa asta
 * Gli annunci saranno conservati in un database a tempo indefinito
+* Non deve essere possibile effettuare lo sniping delle aste
 * Una percentuale del prezzo base dell’asta andrà ai gestori dell’applicativo
 * Ad ogni utente è permessa la creazione di un solo account
 
