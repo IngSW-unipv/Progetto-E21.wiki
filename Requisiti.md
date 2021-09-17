@@ -8,6 +8,8 @@
 * Possibilità di visualizzare il profilo degli altri utenti e le recensioni su di loro
 * Possibilità di scrivere recensioni dopo acquisti
 * Possibilità di scambiare messaggi tra venditore e acquirente
+* Possibilità di pagare con criptovalute collegando il proprio wallet ( metamask ..) 
+* Possibilità di segnalare utenti ai moderatori
 
 
 ## **Requisiti di sistema**
@@ -28,6 +30,7 @@
 * La piattaforma sarà sviluppata in linguaggio Java e HTML
 * I dati verranno conservati in un database MySQL
 
+
 # **Requisiti di dominio**
 * L’utente al momento della registrazione accetta un contratto che lo vincola al pagamento della somma di denaro dovuta in caso di vincita ad un asta
 * Le aste devono rispettare certi requisiti per poter essere pubblicate
@@ -35,6 +38,7 @@
 * Non deve essere possibile effettuare lo sniping delle aste
 * Una percentuale del prezzo base dell’asta andrà ai gestori dell’applicativo
 * Ad ogni utente è permessa la creazione di un solo account
+* Richiesta di un deposito al momento della prima puntata
 
 
 
