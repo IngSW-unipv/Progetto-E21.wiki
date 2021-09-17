@@ -54,4 +54,5 @@
 
 * Se l'annuncio contiene testi o immagini non consentite può essere scartato in fase di revisione, il venditore verrà notificato e dovrà crearne uno nuovo.
 * Il compratore si rifiuta di pagare entro il tempo limite e incorre in una sanzione
+* Se vengono effettuate due puntate in contemporanea sulla stessa asta, l'utente che ha effettuato la seconda verrà notificato e dovrà ripetere la procedura a prezzo aggiornato
 
