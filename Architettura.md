@@ -6,17 +6,20 @@ La maggior parte delle classi sono di questo tipo, in particolare quelle che si 
 `AuctionHouse` si occupa di effettuare tutte le operazioni cruciali sui dati, tra cui inserimento ed eliminazione di aste o utenti, gestione delle puntate, pagamenti e aggiornamento dei dati personali degli utenti 
 
 ## View
-La parte di view è stata realizzata in html sfruttando in parte l’applicativo Nicepage e il tutto viene implementato usando l’engine di Rythm. L’interazione con quest'ultimo tuttavia ha reso difficile l’implementazione di alcuni file `css` e `js `e pertanto , per una corretto funzionamento, tali file sono stati aggiunti su google drive e implementati sulle pagine html come link.  
-Viene usata l’architettura del tipo client-server. 
+La parte di view è stata realizzata in html sfruttando in parte l’applicativo Nicepage e il tutto viene implementato usando l’engine di Rythm. L’interazione con quest'ultimo tuttavia ha reso difficile l’implementazione di alcuni file `css` e `js `e pertanto , per una corretto funzionamento, tali file sono stati aggiunti su google drive e implementati sulle pagine html come link.
 All’interno delle pagine `web` possiamo trovare:
-* campi per l’inserimento dei dati
-* possibilità di poter scrivere una recensione
-* chat tra più utenti
-* creazione di una o più aste  
+* Pagina di Login e registrazione
+* Home page con tutte le aste aperte
+* Profili utente
+* Pagina per la modifica informazioni personali
+* Pagina con una lista delle conversazioni aperte e relativa conversazione
+* Pagina con lista dei pagamenti in entrata e in uscita 
+* Pagina dedicata al pagamento/conferma ricezione e successiva recensione
 
 Inoltre vi esiste la `view` del moderatore, più semplificata, dove è possibile trovare:
-* login
-* Possibilità di approvare o rifiutare l’asta creata da un utente
+* Pagina di Login
+* Home page con aste in attesa di approvazione
+* Pagina con dettagli di un'asta e possibilità di approvarla o rifiutarla
 
 ## Controller
 A fare le veci del controller sono le classi `WelcomeServlet` e `WelcomServletModerator` che si occupano rispettivamente di soddisfare le richieste get e post ricevute dagli utenti
