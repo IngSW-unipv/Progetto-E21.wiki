@@ -22,7 +22,7 @@ Inoltre vi esiste la `view` del moderatore, più semplificata, dove è possibile
 * Pagina con dettagli di un'asta e possibilità di approvarla o rifiutarla
 
 ## Controller
-A fare le veci del controller sono le classi `WelcomeServlet` e `WelcomServletModerator` che si occupano rispettivamente di soddisfare le richieste get e post ricevute dagli utenti
+A fare le veci del controller sono le classi `WelcomeServlet` e `WelcomServletModerator` che si occupano rispettivamente di soddisfare le richieste get e post ricevute dagli utenti tramite thread.
 Si è preferito dividere l’applicativo in due per garantire una sicurezza maggiore agli account con un ruolo più critico. I moderatori dovranno collegarsi quindi ad una pagina diversa per potersi autenticare e idealmente potranno fare ciò soltanto tramite la rete locale dell’azienda.
 La gestione della sessione è effettuata tramite degli identificativi che vengono assegnati al momento del login (cookie) che vengono scambiati tra client e client e server durante ogni interazione.
 
