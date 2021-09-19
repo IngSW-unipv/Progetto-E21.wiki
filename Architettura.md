@@ -1,4 +1,4 @@
-Per l’implementazione del progetto è stata scelta un’architettura Client/Server a con la scomposizione del server tramite un'architettura a strati
+Per l’implementazione del progetto è stata scelta un’architettura Client/Server con la scomposizione del server tramite un'architettura a strati
 
 
 ## Presentazione
@@ -25,13 +25,11 @@ Si è preferito dividere l’applicativo in due per garantire una sicurezza magg
 La gestione della sessione è effettuata tramite degli identificativi che vengono assegnati al momento del login (cookie) che vengono scambiati tra client e client e server durante ogni interazione.
 
 
-## Modellazione del dominio
-In questa categoria sono incluse tutte le classi ed oggetti legati al concetto di una casa d'aste e che vengono usati per modellizzarla:
-Auction, Lot, Item, ChatMessage, Review, User, Participant, CreditCard, Address. 
-
 
 ## Strato di gestione dati
-La classe a cui è stato affidato questo compito è `AuctionHouse` che si occupa di effettuare tutte le interrogazioni al DB e operazioni cruciali sui dati, tra cui l'inserimento ed eliminazione di aste o utenti, gestione delle puntate, pagamenti e aggiornamento dei dati personali degli utenti 
+La classe a cui è stato affidato questo compito è `AuctionHouse` che si occupa di effettuare tutte le interrogazioni al DB e operazioni cruciali sui dati, tra cui l'inserimento ed eliminazione di aste o utenti, gestione delle puntate, pagamenti e aggiornamento dei dati personali degli utenti.
+`AuctionHouse` inoltre si appoggia a classi ed oggetti legati al dominio di riferimento che vengono usati per modellizzarla:
+Auction, Lot, Item, ChatMessage, Review, User, Participant, CreditCard, Address.  
 
 
 ## Base di dati
