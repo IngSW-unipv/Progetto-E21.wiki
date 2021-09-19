@@ -56,3 +56,9 @@
 * Il compratore si rifiuta di pagare entro il tempo limite e incorre in una sanzione
 * Se vengono effettuate due puntate in contemporanea sulla stessa asta, l'utente che ha effettuato la seconda verrà notificato e dovrà ripetere la procedura a prezzo aggiornato
 
+
+
+# Caso d'uso 3: Moderatore
+Il moderatore dopo essersi autenticato viene indirizzato alla home page dove vedrà la lista di aste in attesa di approvazione, cliccando su di esse potrà vederle in dettaglio e decidere se approvarle o respingerle se contengono testi o immagini non appropriati.
+
+
