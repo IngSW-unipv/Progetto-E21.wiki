@@ -1,4 +1,5 @@
 Per l’implementazione del progetto è stata scelta un’architettura Client/Server con la scomposizione del server tramite un'architettura a strati
+Sono inoltre stati creati due server distinti, uno per gli utenti ed uno esclusivamente per i moderatori.
 
 
 ## Presentazione
