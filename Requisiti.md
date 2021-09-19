@@ -8,8 +8,6 @@
 * Possibilità di visualizzare il profilo degli altri utenti e le recensioni su di loro
 * Possibilità di scrivere recensioni dopo acquisti
 * Possibilità di scambiare messaggi tra venditore e acquirente
-* Possibilità di pagare con criptovalute collegando il proprio wallet ( metamask ..) 
-* Possibilità di segnalare utenti ai moderatori
 
 
 ## **Requisiti di sistema**
