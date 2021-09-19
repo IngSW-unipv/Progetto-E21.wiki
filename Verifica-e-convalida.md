@@ -7,7 +7,7 @@ Si sono verificati, inizialmente, degli errori con il caricamento del CSS e Java
 Per l’esecuzione di alcuni test di unità è stato utilizzato il Framework JUnit. La classe sulla quale sono stati effettuati i test è AuctionHouse:
 
 . placeBidTest() 
-Questo test realizza un’offerta ad un’asta
+Questo si assicura del corretto funzionamento delle puntate su un asta
 
 
 . userDeleteTest() verifica la corretta creazione e successiva cancellazione di un utente 
