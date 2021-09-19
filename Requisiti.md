@@ -27,7 +27,8 @@
 ## **Requisiti organizzativi**
 * La piattaforma sarà sviluppata in linguaggio Java e HTML
 * I dati verranno conservati in un database MySQL
-
+* Architettura Client/Server
+* Architettura a strati per il Server
 
 # **Requisiti di dominio**
 * L’utente al momento della registrazione accetta un contratto che lo vincola al pagamento della somma di denaro dovuta in caso di vincita ad un asta
